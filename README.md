@@ -1,50 +1,33 @@
-## Building in public
+<a href="https://github.com/abdelrhmanfarouk11"><img src="https://www.gitskins.com/api/section/hero?username=abdelrhmanfarouk11&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110126462%3Fv%3D4" alt="Abdelrhman Farouk" /></a>
 
-<div align="center">
+<br/><br/>
 
-# abdelrhmanfarouk11
+<a href="https://my-portfolio-oi25.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff6a00?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://abdelrhman-farouk-crm-projects.vercel.app/"><img src="https://img.shields.io/badge/CenterCRM-1a1a1a?style=for-the-badge&logo=electron&logoColor=ff6a00" alt="CenterCRM" /></a>
 
-> Technical founder
+🛠️ Tech stack
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=abdelrhmanfarouk11"><img src="https://www.gitskins.com/api/section/hero?username=abdelrhmanfarouk11&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110126462%3Fu%3D8f72c4f139f4cc5663609c95077eabbb7d4386b9%26v%3D4" alt="abdelrhmanfarouk11 hero visual" /></a>
-</p>
+🚀 Projects
 
-</div>
+CenterCRM
 
-## The point of view
+Offline desktop CRM for educational centers. Electron · React · Node.js WhatsApp notifications, financial reports, per-device licensing. I designed the architecture and licensing approach and used AI tools to write much of the code. Project page
 
-> Abdelrhman Farouk — Full‑Stack Developer
+Waffr
 
-🧩 Backend: Laravel, PHP, Express.js  
-🎨 Frontend: React, JavaScript, Tailwind CSS, Bootstrap, HTML, CSS  
-🛠️ To
+Donation platform. React · Laravel Role-based admin dashboard.
 
-- 👥 **1** followers · **0** following
+3D-organizer
 
-*Small, useful work over vague claims.*
+TypeScript
 
-## Products and proof
+movie-app · to-do-app
 
-<table>
-<tr><td width="32%"><b><a href="https://github.com/abdelrhmanfarouk11/centerCRM">centerCRM</a></b></td><td>A selected project from this GitHub profile.<br/><sub>JavaScript · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/abdelrhmanfarouk11/final-project">final-project</a></b></td><td>A selected project from this GitHub profile.<br/><sub>JavaScript · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/abdelrhmanfarouk11/on-site5">on-site5</a></b></td><td>A selected project from this GitHub profile.<br/><sub>PHP · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/abdelrhmanfarouk11/3D-organizer">3D-organizer</a></b></td><td>A selected project from this GitHub profile.<br/><sub>TypeScript · 0 stars</sub></td></tr>
-</table>
+React · TypeScript Movies from an API, and an everyday tasks app.
 
-## Momentum
+🎓 Background
 
-<table>
-<tr><td align="center"><b>6</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>8</b><br/><sub>contributions</sub></td></tr>
-</table>
+First-year, Faculty of Computers and AI (Cybersecurity), Suez National University
 
-## Start a conversation
+Web Development track, WE Applied Technology School (2026)
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=abdelrhmanfarouk11&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110126462%3Fu%3D8f72c4f139f4cc5663609c95077eabbb7d4386b9%26v%3D4" alt="abdelrhmanfarouk11 social visual" />
-</p>
-
-<a href="https://github.com/abdelrhmanfarouk11">GitHub</a>
-
-<p align="center"><sub>abdelrhmanfarouk11 · Founder profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=abdelrhmanfarouk11">GitSkins</a></sub></p>
+Looking for a student internship or junior developer role
